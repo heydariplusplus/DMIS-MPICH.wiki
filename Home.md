@@ -1,2 +1,2 @@
-### Welcome to an Implementation of Distributed Maximal Independent Set with MPICH
+### Welcome to an Implementation of `D`istributed `M`aximal `I`ndependent `S`et with `MPICH` (DMIS-MPICH)
 
