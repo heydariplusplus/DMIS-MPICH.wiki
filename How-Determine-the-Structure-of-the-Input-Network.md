@@ -3,23 +3,23 @@
 ### Example
 
 > Let graph `G= (V, E)` be the input graph, where `V= {v1, v2, v3, v4}` and `E= {(v1, v2), (v1, v4), (v2, v3)}`. First of all, a folder with name `Input` is created. Second, the vertices are labeled; for example, the label of `v1`, `v2`, `v3`, `v4` are `0`, `1`, `2`, and `3` respectively. Next, four files with names `0.txt`, `1.txt`, `2.txt`, `3.txt` is created in `Input`. Finally, each file is filled. In what follows, the contents of the files are shown.
-
-`0.txt`
 >
->1
+>`0.txt`
+>>
+>>1
+>>
+>>3
 >
->3
-
-`1.txt`
+>`1.txt`
+>>
+>>0
+>>
+>>2
 >
->0
+>`2.txt`
+>>
+>>1
 >
->2
-
-`2.txt`
->
->1
-
-`3.txt`
->
->0
+>`3.txt`
+>>
+>>0
