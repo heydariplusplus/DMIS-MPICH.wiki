@@ -1,3 +1,5 @@
+Here, the way of running the program on Linux Ubuntu is explained.
+ 
 *  Run the following commands
 1. `$ sudo apt-get install build-essential`
 2. `$ sudo apt-get update`
