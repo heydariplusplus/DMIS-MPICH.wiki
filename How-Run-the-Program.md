@@ -12,4 +12,4 @@
 
 ***
 ### Notes
-* The Output is inserted in 'Output' folder.
+* The Output is inserted in _Output_ folder.
