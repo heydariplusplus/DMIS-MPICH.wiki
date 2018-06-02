@@ -11,5 +11,5 @@
 3. `$ mpirun -n X ./main ~/DMPI-MPICH/Input ~/DMPI-MPICH/Output` (`X` is the number of nodes of the input network)
 
 ***
-Notes
+### Notes
 * The Output is inserted in 'Output' folder.
