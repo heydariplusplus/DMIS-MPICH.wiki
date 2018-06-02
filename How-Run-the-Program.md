@@ -9,3 +9,7 @@
 1. `$ cd ~/DMPI-MPICH`
 2. `$ mpic++ -o main main.cpp node.cpp misAlgorithm.cpp`
 3. `$ mpirun -n X ./main ~/DMPI-MPICH/Input ~/DMPI-MPICH/Output` (`X` is the number of nodes of the input network)
+
+***
+Notes
+* The Output is inserted in 'Output' folder.
