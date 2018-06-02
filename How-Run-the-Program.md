@@ -1,6 +1,6 @@
 ### Here, a guide for running the program on Ubuntu is explained.
  
-*  Run the following commands
+*  Run the following commands:
 1. `$ sudo apt-get install build-essential`
 2. `$ sudo apt-get update`
 3. `$ sudo apt-get install mpich`
