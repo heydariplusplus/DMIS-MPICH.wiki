@@ -1,4 +1,4 @@
-### Here, the way of running the program on Ubuntu is explained.
+### Here, a guide for running the program on Ubuntu is explained.
  
 *  Run the following commands
 1. `$ sudo apt-get install build-essential`
