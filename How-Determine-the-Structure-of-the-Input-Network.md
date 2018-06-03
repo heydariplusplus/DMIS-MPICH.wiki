@@ -1,6 +1,6 @@
 ### Determination of the Input Network's Structure
 Consider that the input network is modeled by **simple undirected** graph `G= (V, E)`, where `V` and `E` denote the set of nodes and edges respectively. Let `|V|:=n` (the number of vertices is `n`) and `|E|:=m` (the number of edges is `m`). The vertices of the graph are labeled by `{0, 1, ..., n-1}` uniquely. For each vertex `v` with label `i`, file `i.txt` is created. In each line of file `i.txt`, the label of one neighbor of the vertex with label `i` is written. 
-### Example
+### An Example
 
 Let graph `G= (V, E)` be the input graph, where `V= {v1, v2, v3, v4}` and `E= {(v1, v2), (v1, v4), (v2, v3)}`. First of all, the vertices are labeled; for example, the label of `v1`, `v2`, `v3`, `v4` are `0`, `1`, `2`, and `3` respectively.
  
