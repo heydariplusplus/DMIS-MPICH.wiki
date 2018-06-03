@@ -8,7 +8,7 @@
 * Run the following commands
 1. `$ cd ~/DMPI-MPICH`
 2. `$ mpic++ -o main main.cpp node.cpp misAlgorithm.cpp`
-3. `$ mpirun -n X ./main ~/DMPI-MPICH/Input ~/DMPI-MPICH/Output` (`X` is the number of nodes of the input network; for example, if the number of nodes is 9, then `$ mpirun -n 9 ./main ~/DMPI-MPICH/Input ~/DMPI-MPICH/Output`)
+3. `$ mpirun -n X ./main ~/DMPI-MPICH/Input ~/DMPI-MPICH/Output` (`X` is the number of nodes of the input network; for example, if the number of nodes is 18, then `$ mpirun -n 18 ./main ~/DMPI-MPICH/Input ~/DMPI-MPICH/Output`)
 
 ***
 ### Notes
