@@ -3,6 +3,20 @@ This program is an implementation of [Luby's algorithm](https://epubs.siam.org/d
 ***
 ### Maximal Independent Set
 Given an undirected graph `G= (V, E)`, an independent set in `G` is a subset of vertices `U` &#8838; `V`, such that no two vertices in `U` are adjacent. An independent set `U` is called MIS if no further vertex can be added to `U` without violating independence condition.
+
+**An Example**
+
+Consider the following graph. This graph has some independent set and some maximal independent set. In what follows, three of its independent sets and three of its maximal independent sets are shown.
+
+![g1](https://user-images.githubusercontent.com/39858314/40887900-dfafc02c-6764-11e8-9d72-94eb8c91bb40.jpg)
+
+In each of the following graphs, the orange vertices are members of an independent set.
+
+![g2](https://user-images.githubusercontent.com/39858314/40887924-345a425a-6765-11e8-86ba-01805b69f26e.jpg)
+
+In each of the following graphs, the orange vertices are members of a maximal independent set.
+
+![g3](https://user-images.githubusercontent.com/39858314/40887925-3495a692-6765-11e8-9cd7-6e7621581e22.jpg)
 ***
 ### An Explanation of Luby's Algorithm
 
