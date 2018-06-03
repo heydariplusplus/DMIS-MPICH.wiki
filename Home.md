@@ -20,6 +20,6 @@ In each of the following graphs, the orange vertices are members of a maximal in
 ***
 ### Luby's Algorithm
 
-The following algorithm is [Luby's algorithm](https://epubs.siam.org/doi/abs/10.1137/0215074). It is a randomized distributed algorithm, which finds a maximal independent set in `O(log n) with high probability`.
+The following algorithm is [Luby's algorithm](https://epubs.siam.org/doi/abs/10.1137/0215074). It is a randomized distributed algorithm, which finds a maximal independent set in `O(log n) rounds with high probability` (`n` is the number of nodes). Indeed, in each node, the while loop of the following algorithm terminates in `O(log n) rounds with high probability`. 
  
 ![lubysalgorithm](https://user-images.githubusercontent.com/39858314/40889396-1def80f0-677b-11e8-8161-3cffa89753cb.png)
