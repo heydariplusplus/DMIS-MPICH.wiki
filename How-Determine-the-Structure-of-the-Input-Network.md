@@ -4,7 +4,7 @@ Consider that the input network is modeled by **simple undirected** graph `G= (V
 
 Let graph `G= (V, E)` be the input graph, where `V= {v1, v2, v3, v4}` and `E= {(v1, v2), (v1, v4), (v2, v3)}`. First of all, the vertices are labeled; for example, the label of `v1`, `v2`, `v3`, `v4` are `0`, `1`, `2`, and `3` respectively.
  
-![exampleinputgraph](https://user-images.githubusercontent.com/39858314/40883384-abd5b4a4-6710-11e8-8c08-d77ae3fe253e.jpg)
+![exampleinputgraph](https://user-images.githubusercontent.com/39858314/40883404-3d813af4-6711-11e8-80a2-9338100ede35.jpg)
 
 Second, a folder with name `Input` is created. Next, four files with names `0.txt`, `1.txt`, `2.txt`, `3.txt` is created in `Input`. 
 
