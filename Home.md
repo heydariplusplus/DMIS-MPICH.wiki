@@ -18,6 +18,8 @@ In each of the following graphs, the orange vertices are members of a maximal in
 
 ![g3](https://user-images.githubusercontent.com/39858314/40887925-3495a692-6765-11e8-9cd7-6e7621581e22.jpg)
 ***
-### An Explanation of Luby's Algorithm
+### Luby's Algorithm
 
-
+The following algorithm is Luby's algorithm.
+ 
+![lubysalgorithm](https://user-images.githubusercontent.com/39858314/40889396-1def80f0-677b-11e8-8161-3cffa89753cb.png)
