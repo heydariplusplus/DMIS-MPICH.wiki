@@ -1,6 +1,6 @@
 * [Home][home]
 * [How Run the Program][runProgram]
-* [How Determine the Structure of the Input Network][inputNetwork]
+* [How to Determine the Structure of the Input Network][inputNetwork]
 * [How the Program Works][howWorks]
 
 [home]: https://github.com/heydariplusplus/DMIS-MPICH/wiki
