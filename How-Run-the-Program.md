@@ -13,4 +13,4 @@
 ***
 ### Notes
 * The Output is inserted in _Output_ folder. For each node of the input network, a file, that containes the status of the node (the result of the program) and other related data, is generated.
-* The Input folder should be created as described [here](https://github.com/heydariplusplus/DMIS-MPICH/wiki/How-Determine-the-Structure-of-the-Input-Network).
+* The Input folder should be created as described [here](https://github.com/heydariplusplus/DMIS-MPICH/wiki/How-to-Determine-the-Structure-of-the-Input-Network).
