@@ -31,6 +31,8 @@ in the explanation of the next method.
 In Round6 method, if the status of the node is Unknown, it updates the list (vecNeiId) that contains the neighbors Ids. 
 In the update task, the node deletes the Ids of all ComMis neighbors from vecNeiId.
 It should be noted that the nodes with status Mis or ComMis are deactivate at the end of each iteration. 
-The update task is necessary because if it is not done, in the next iteration, the node waits for receiving messages from the deactivate neighbors.
+The update task is necessary because if it is not done, in the next iteration, the node waits for receiving messages from the deactivate neighbors. 
 
 ![round6](https://user-images.githubusercontent.com/39858314/40902048-cf0fa5c4-67e7-11e8-8928-cce72f4f9059.jpg)
+
+Nodes with status Unknown continue to run the while loop until their statuses are changed.
