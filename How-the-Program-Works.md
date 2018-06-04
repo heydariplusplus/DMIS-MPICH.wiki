@@ -23,7 +23,7 @@ If there is at least one neighbor with status Mis, then the status of the node w
 
 ![round4](https://user-images.githubusercontent.com/39858314/40902044-ce30b756-67e7-11e8-9222-f640978ee87b.jpg)
 
-In Round5 method, if the status of a node is ComMis, then it sends its Id to its neighbors. The resean of this task is explained 
+In Round5 method, if the status of a node is ComMis, then it sends its Id to its neighbors. The reasen of this task is explained 
 in the explanation of the next method.
 
 ![round5](https://user-images.githubusercontent.com/39858314/40902047-ce6e3b3a-67e7-11e8-94c9-8b7a9da7a77b.jpg)
